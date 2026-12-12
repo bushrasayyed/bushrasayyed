@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Bushra Sayyed</h1>
 
-<h3 align="center">Product-Minded Builder | Aspiring APM / Junior Product Manager | Tech + Product</h3>
+<h3 align="center">Product-Minded Builder | Tech + Product</h3>
 
 <p align="center">
   <i>Curious about how products are built, why people use them, and what makes them better.</i>
